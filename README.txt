@@ -60,10 +60,9 @@ Yes, from **DahuConcept Booking > Availability** you can block any specific date
 
 == Screenshots ==
 
-1. Step 1 — calendar and available time slots, Calendly-style selection.
-2. Step 1 detail — picking a date opens the time slot panel.
-3. Step 2 — contact form with the previously selected date/time shown in the header.
-4. Admin — managing weekly availability and blocking one-off slots.
+1. The widget a visitor sees: a month of open days on the left, the times free on the chosen day on the right.
+2. The second step, reached by picking a time: a name, an email, and anything worth knowing before the appointment.
+3. The availability screen: the weekly schedule, and a one-off slot closed without touching it.
 
 == Changelog ==
 
